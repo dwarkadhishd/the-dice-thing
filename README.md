@@ -18,7 +18,7 @@ A simple two-player dice game built using HTML, CSS, and JavaScript as part of A
 - Conditional statements.
 - Updating images dynamically.
 
-
+> to use this game use this link: [Dice Game](https://dwarkadhishd.github.io/the-dice-thing/dice.html)
 ### Author
 Dwarkadhish Deshmukh
 [GitHub Profile](https://github.com/dwarkadhishd)
