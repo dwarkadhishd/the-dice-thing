@@ -11,7 +11,10 @@ var image2 = document.querySelector(".img2");
 - the querySelectorAll() will select multiple elements 
 - all the matching element like an list, array, a collection of elements.
 - Use an index [ ] to access a particular element.
-> Remember indexing starts from '0'  [0],[1],[2]....
+> Remember indexing starts from '0'  which is [0],[1],[2]....
+
 ```javascript
 var image1 = document.querySelectorAll("img")[0];
+or 
+var image1 = document.querySelectorAll("img");
 ```

@@ -33,17 +33,6 @@ var randomNumber2 = Math.floor(Math.random() * 6) + 1;
 //     document.querySelector(".img2").setAttribute("src", "./assets/dice6.png");
 // }
 
-
-// if (randomNumber1 > randomNumber2) {
-//     document.querySelector("h1").innerHTML = "🚩 Player 1 Win";
-// } else if(randomNumber1 < randomNumber2) {
-//     document.querySelector("h1").innerHTML = "Player 2 Win 🚩";
-// } else if(randomNumber1 === randomNumber2) {
-//     document.querySelector("h1").innerHTML = "🚩 Draw 🚩";
-// }
-
-
-
 // --- Above code is also 'correct' but it is very lengthy and it is very time taking to write. So there is another way to run this code,
 
 var randomDiceImages = "dice" + randomNumber1 + ".png"; // dice1.png to dice6.png
@@ -60,3 +49,11 @@ var randomDiceImages = "./assets/dice" + randomNumber2 + ".png";
 
 var image2 = document.querySelector(".img2");
 image2.setAttribute("src", randomDiceImages);
+
+if (randomNumber1 > randomNumber2) {
+    document.querySelector("h1").innerHTML = "🚩 Player 1 Win";
+} else if(randomNumber1 < randomNumber2) {
+    document.querySelector("h1").innerHTML = "Player 2 Win 🚩";
+} else if(randomNumber1 === randomNumber2) {
+    document.querySelector("h1").innerHTML = "🚩 Draw 🚩";
+}
